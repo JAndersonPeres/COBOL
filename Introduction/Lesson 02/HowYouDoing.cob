@@ -1,0 +1,27 @@
+       IDENTIFICATION DIVISION.
+           PROGRAM-ID. HOWYOUDOING.
+           AUTHOR. ANDERSON PERES.
+       
+       ENVIRONMENT DIVISION.
+
+       DATA DIVISION.
+       WORKING-STORAGE SECTION.
+
+       01 NAME     PIC A(020).
+       01 DATE-NOW.
+           05 YEAR-NOW     PIC 9(004).
+           05 MONTH-NOW    PIC 9(002).
+           05 DAY-NOW      PIC 9(002).
+
+       PROCEDURE DIVISION.
+       MAIN.
+           DISPLAY "ENTER NAME: ".
+           ACCEPT NAME.
+           ACCEPT DATE-NOW FROM DATE YYYYMMDD.
+           DISPLAY "WELCOME " NAME.
+           DISPLAY "YOU KNOW, TODAY IS " DAY-NOW "/" MONTH-NOW "/"
+           YEAR-NOW.
+           DISPLAY DATE-NOW.
+
+       STOP RUN.
+       END PROGRAM HOWYOUDOING.
